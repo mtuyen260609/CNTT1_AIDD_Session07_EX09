@@ -1,0 +1,13 @@
+﻿
+> build
+> vite build
+
+vite v7.1.5 building for production...
+transforming...
+✓ 31 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.41 kB │ gzip:  0.29 kB
+dist/assets/index-Cmj0ew6L.css    3.21 kB │ gzip:  0.98 kB
+dist/assets/index-Chv5qZ-6.js   194.57 kB │ gzip: 61.27 kB
+✓ built in 1.16s

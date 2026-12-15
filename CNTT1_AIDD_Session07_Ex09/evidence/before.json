@@ -1,0 +1,110 @@
+{
+  "time": "2026-12-15T03:25:44.915Z",
+  "results": [
+    {
+      "date": "2026-12-16",
+      "room": "Phòng Sen",
+      "from": "09:00",
+      "to": "11:00",
+      "route": "bookings",
+      "expected": 201,
+      "actual": 201,
+      "message": "Đã đặt phòng",
+      "saved": [
+        {
+          "id": 4,
+          "room_id": 1,
+          "owner": "Nam",
+          "title": "Họp kế hoạch",
+          "date": "2026-12-16",
+          "start_time": "09:00",
+          "end_time": "11:00",
+          "cancelled_at": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "room": "Phòng Sen",
+      "from": "09:00",
+      "to": "11:01",
+      "route": "bookings",
+      "expected": 400,
+      "actual": 400,
+      "message": "Mỗi lịch dài tối đa 2 giờ",
+      "saved": []
+    },
+    {
+      "date": "2026-12-18",
+      "room": "Phòng Sen",
+      "from": "09:00",
+      "to": "09:15",
+      "route": "bookings",
+      "expected": 201,
+      "actual": 201,
+      "message": "Đã đặt phòng",
+      "saved": [
+        {
+          "id": 5,
+          "room_id": 1,
+          "owner": "Nam",
+          "title": "Giao ban",
+          "date": "2026-12-18",
+          "start_time": "09:00",
+          "end_time": "09:15",
+          "cancelled_at": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "room": "Phòng Sen",
+      "from": "09:00",
+      "to": "09:14",
+      "route": "bookings",
+      "expected": 400,
+      "actual": 400,
+      "message": "Mỗi lịch cần dài ít nhất 15 phút",
+      "saved": []
+    },
+    {
+      "route": "bookings/1/reschedule",
+      "from": "08:00",
+      "to": "12:00",
+      "expected": 400,
+      "actual": 200,
+      "before": {
+        "id": 1,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp nhóm tuần",
+        "date": "2026-12-14",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled_at": null
+      },
+      "after": [
+        {
+          "id": 1,
+          "room_id": 1,
+          "owner": "Nam",
+          "title": "Họp nhóm tuần",
+          "date": "2026-12-14",
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled_at": "2026-12-15T03:25:44.007Z"
+        },
+        {
+          "id": 6,
+          "room_id": 1,
+          "owner": "Nam",
+          "title": "Họp nhóm tuần",
+          "date": "2026-12-14",
+          "start_time": "08:00",
+          "end_time": "12:00",
+          "cancelled_at": null
+        }
+      ]
+    }
+  ]
+}

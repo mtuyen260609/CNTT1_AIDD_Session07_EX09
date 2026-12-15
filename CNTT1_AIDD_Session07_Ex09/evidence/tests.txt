@@ -1,0 +1,251 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# (node:27704) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# API: http://localhost:53994
+# Subtest: Sen | đặt mới 09:00–09:14
+ok 1 - Sen | đặt mới 09:00–09:14
+  ---
+  duration_ms: 48.1856
+  type: 'test'
+  ...
+# Subtest: Sen | đổi giờ 09:00–09:14
+ok 2 - Sen | đổi giờ 09:00–09:14
+  ---
+  duration_ms: 13.7329
+  type: 'test'
+  ...
+# Subtest: Sen | đặt mới 09:00–09:15
+ok 3 - Sen | đặt mới 09:00–09:15
+  ---
+  duration_ms: 7.8898
+  type: 'test'
+  ...
+# Subtest: Sen | đổi giờ 09:00–09:15
+ok 4 - Sen | đổi giờ 09:00–09:15
+  ---
+  duration_ms: 12.3537
+  type: 'test'
+  ...
+# Subtest: Sen | đặt mới 09:00–11:00
+ok 5 - Sen | đặt mới 09:00–11:00
+  ---
+  duration_ms: 10.2821
+  type: 'test'
+  ...
+# Subtest: Sen | đổi giờ 09:00–11:00
+ok 6 - Sen | đổi giờ 09:00–11:00
+  ---
+  duration_ms: 8.2143
+  type: 'test'
+  ...
+# Subtest: Sen | đặt mới 09:00–11:01
+ok 7 - Sen | đặt mới 09:00–11:01
+  ---
+  duration_ms: 3.6
+  type: 'test'
+  ...
+# Subtest: Sen | đổi giờ 09:00–11:01
+ok 8 - Sen | đổi giờ 09:00–11:01
+  ---
+  duration_ms: 5.8237
+  type: 'test'
+  ...
+# Subtest: Sen | đặt mới 08:00–12:00
+ok 9 - Sen | đặt mới 08:00–12:00
+  ---
+  duration_ms: 6.5713
+  type: 'test'
+  ...
+# Subtest: Sen | đổi giờ 08:00–12:00
+ok 10 - Sen | đổi giờ 08:00–12:00
+  ---
+  duration_ms: 5.0184
+  type: 'test'
+  ...
+# Subtest: Sen | đặt mới 08:00–12:01
+ok 11 - Sen | đặt mới 08:00–12:01
+  ---
+  duration_ms: 4.5719
+  type: 'test'
+  ...
+# Subtest: Sen | đổi giờ 08:00–12:01
+ok 12 - Sen | đổi giờ 08:00–12:01
+  ---
+  duration_ms: 5.2513
+  type: 'test'
+  ...
+# Subtest: Trúc | đặt mới 09:00–09:14
+ok 13 - Trúc | đặt mới 09:00–09:14
+  ---
+  duration_ms: 3.0369
+  type: 'test'
+  ...
+# Subtest: Trúc | đổi giờ 09:00–09:14
+ok 14 - Trúc | đổi giờ 09:00–09:14
+  ---
+  duration_ms: 6.1949
+  type: 'test'
+  ...
+# Subtest: Trúc | đặt mới 09:00–09:15
+ok 15 - Trúc | đặt mới 09:00–09:15
+  ---
+  duration_ms: 4.1913
+  type: 'test'
+  ...
+# Subtest: Trúc | đổi giờ 09:00–09:15
+ok 16 - Trúc | đổi giờ 09:00–09:15
+  ---
+  duration_ms: 4.9432
+  type: 'test'
+  ...
+# Subtest: Trúc | đặt mới 09:00–11:00
+ok 17 - Trúc | đặt mới 09:00–11:00
+  ---
+  duration_ms: 4.0316
+  type: 'test'
+  ...
+# Subtest: Trúc | đổi giờ 09:00–11:00
+ok 18 - Trúc | đổi giờ 09:00–11:00
+  ---
+  duration_ms: 6.1274
+  type: 'test'
+  ...
+# Subtest: Trúc | đặt mới 09:00–11:01
+ok 19 - Trúc | đặt mới 09:00–11:01
+  ---
+  duration_ms: 2.4566
+  type: 'test'
+  ...
+# Subtest: Trúc | đổi giờ 09:00–11:01
+ok 20 - Trúc | đổi giờ 09:00–11:01
+  ---
+  duration_ms: 3.8687
+  type: 'test'
+  ...
+# Subtest: Trúc | đặt mới 08:00–12:00
+ok 21 - Trúc | đặt mới 08:00–12:00
+  ---
+  duration_ms: 2.3051
+  type: 'test'
+  ...
+# Subtest: Trúc | đổi giờ 08:00–12:00
+ok 22 - Trúc | đổi giờ 08:00–12:00
+  ---
+  duration_ms: 4.0365
+  type: 'test'
+  ...
+# Subtest: Trúc | đặt mới 08:00–12:01
+ok 23 - Trúc | đặt mới 08:00–12:01
+  ---
+  duration_ms: 2.3533
+  type: 'test'
+  ...
+# Subtest: Trúc | đổi giờ 08:00–12:01
+ok 24 - Trúc | đổi giờ 08:00–12:01
+  ---
+  duration_ms: 6.0569
+  type: 'test'
+  ...
+# Subtest: Mai | đặt mới 09:00–09:14
+ok 25 - Mai | đặt mới 09:00–09:14
+  ---
+  duration_ms: 3.247
+  type: 'test'
+  ...
+# Subtest: Mai | đổi giờ 09:00–09:14
+ok 26 - Mai | đổi giờ 09:00–09:14
+  ---
+  duration_ms: 3.9635
+  type: 'test'
+  ...
+# Subtest: Mai | đặt mới 09:00–09:15
+ok 27 - Mai | đặt mới 09:00–09:15
+  ---
+  duration_ms: 3.8814
+  type: 'test'
+  ...
+# Subtest: Mai | đổi giờ 09:00–09:15
+ok 28 - Mai | đổi giờ 09:00–09:15
+  ---
+  duration_ms: 5.0373
+  type: 'test'
+  ...
+# Subtest: Mai | đặt mới 08:00–12:00
+ok 29 - Mai | đặt mới 08:00–12:00
+  ---
+  duration_ms: 3.0178
+  type: 'test'
+  ...
+# Subtest: Mai | đổi giờ 08:00–12:00
+ok 30 - Mai | đổi giờ 08:00–12:00
+  ---
+  duration_ms: 5.2661
+  type: 'test'
+  ...
+# Subtest: Mai | đặt mới 08:00–12:01
+ok 31 - Mai | đặt mới 08:00–12:01
+  ---
+  duration_ms: 2.3235
+  type: 'test'
+  ...
+# Subtest: Mai | đổi giờ 08:00–12:01
+ok 32 - Mai | đổi giờ 08:00–12:01
+  ---
+  duration_ms: 3.5633
+  type: 'test'
+  ...
+# Subtest: Mai | đặt mới 09:00–11:00
+ok 33 - Mai | đặt mới 09:00–11:00
+  ---
+  duration_ms: 5.6773
+  type: 'test'
+  ...
+# Subtest: Mai | đổi giờ 09:00–11:00
+ok 34 - Mai | đổi giờ 09:00–11:00
+  ---
+  duration_ms: 5.4999
+  type: 'test'
+  ...
+# Subtest: Mai | đặt mới 09:00–11:01
+ok 35 - Mai | đặt mới 09:00–11:01
+  ---
+  duration_ms: 3.3006
+  type: 'test'
+  ...
+# Subtest: Mai | đổi giờ 09:00–11:01
+ok 36 - Mai | đổi giờ 09:00–11:01
+  ---
+  duration_ms: 4.7549
+  type: 'test'
+  ...
+# Subtest: AC4 | lịch Sen 09:00–10:00 còn nguyên khi đổi sang 08:00–12:00
+ok 37 - AC4 | lịch Sen 09:00–10:00 còn nguyên khi đổi sang 08:00–12:00
+  ---
+  duration_ms: 6.9352
+  type: 'test'
+  ...
+# Subtest: AC5 | lịch Sen dài có sẵn vẫn giữ chỗ, chỉ đổi khi giờ mới hợp lệ
+ok 38 - AC5 | lịch Sen dài có sẵn vẫn giữ chỗ, chỉ đổi khi giờ mới hợp lệ
+  ---
+  duration_ms: 13.825
+  type: 'test'
+  ...
+# Subtest: Từ chối đổi giờ trùng lịch và giờ không hợp lệ, không thay đổi dữ liệu
+ok 39 - Từ chối đổi giờ trùng lịch và giờ không hợp lệ, không thay đổi dữ liệu
+  ---
+  duration_ms: 20.2064
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 469.0592

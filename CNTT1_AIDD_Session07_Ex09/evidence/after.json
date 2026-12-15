@@ -1,0 +1,115 @@
+{
+  "time": "2026-12-15T03:37:35.955Z",
+  "results": [
+    {
+      "route": "bookings",
+      "status": 201,
+      "saved": {
+        "id": 7,
+        "room_id": 3,
+        "owner": "Nam",
+        "title": "Đào tạo nhân viên",
+        "date": "2026-12-16",
+        "start_time": "08:00",
+        "end_time": "12:00",
+        "cancelled_at": null
+      }
+    },
+    {
+      "route": "bookings/4/reschedule",
+      "startTime": "09:00",
+      "endTime": "11:01",
+      "status": 400,
+      "message": "Mỗi lịch dài tối đa 2 giờ",
+      "before": {
+        "id": 4,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp kế hoạch",
+        "date": "2026-12-16",
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "cancelled_at": null
+      },
+      "after": {
+        "id": 4,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp kế hoạch",
+        "date": "2026-12-16",
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "cancelled_at": null
+      },
+      "countBefore": 7,
+      "countAfter": 7,
+      "afterReload": "Thứ Tư, 16/12 · 09:00–11:00"
+    },
+    {
+      "route": "bookings/6/reschedule",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "status": 400,
+      "message": "Mỗi lịch dài tối đa 2 giờ",
+      "before": {
+        "id": 6,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp nhóm tuần",
+        "date": "2026-12-14",
+        "start_time": "08:00",
+        "end_time": "12:00",
+        "cancelled_at": null
+      },
+      "after": {
+        "id": 6,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp nhóm tuần",
+        "date": "2026-12-14",
+        "start_time": "08:00",
+        "end_time": "12:00",
+        "cancelled_at": null
+      },
+      "countBefore": 7,
+      "countAfter": 7,
+      "afterReload": "Thứ Hai, 14/12 · 08:00–12:00"
+    },
+    {
+      "route": "bookings",
+      "status": 400,
+      "room": "Phòng Mai",
+      "startTime": "08:00",
+      "endTime": "12:01",
+      "message": "Mỗi lịch dài tối đa 4 giờ",
+      "unchanged": true
+    },
+    {
+      "route": "bookings/8/reschedule",
+      "status": 400,
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "before": {
+        "id": 8,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp chuyên môn",
+        "date": "2026-12-20",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled_at": null
+      },
+      "after": {
+        "id": 8,
+        "room_id": 1,
+        "owner": "Nam",
+        "title": "Họp chuyên môn",
+        "date": "2026-12-20",
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled_at": null
+      },
+      "unchanged": true
+    }
+  ]
+}
